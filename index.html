@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sascha Wulf</title>
+<style>
+/* Layout: eine ruhige, linksbündige Spalte, Name groß, darunter eine Zeile und ein Platz für Kontakt */
+:root {
+  --bg: #f4f2ed;
+  --ink: #1c2420;
+  --muted: #5c665f;
+  --accent: #2f5d50;
+  --line: #d9d5cb;
+  --display: Georgia, "Times New Roman", serif;
+  --body: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161b18; --ink: #e8e6df; --muted: #9aa49c; --accent: #7fb5a2; --line: #2a322d;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161b18; --ink: #e8e6df; --muted: #9aa49c; --accent: #7fb5a2; --line: #2a322d;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+h1 {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(2.6rem, 9vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin: 0 0 1.25rem;
+  text-wrap: balance;
+}
+.rule { width: 3.5rem; height: 3px; background: var(--accent); border: 0; margin: 0 0 1.5rem; }
+p { margin: 0; color: var(--muted); max-width: 34rem; }
+footer {
+  width: 100%;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.25rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>Sascha Wulf</h1>
+  <hr class="rule">
+  <p>Diese Seite ist noch im Aufbau.</p>
+</main>
+<footer>saschawulf.de</footer>
+</body>
+</html>
